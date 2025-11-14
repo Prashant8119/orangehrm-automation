@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Test Suite">
+	<test name="OrangeHRM Tests">
+		<classes>
+			<class name="com.automation.tests.OrangeHRMTest" />
+		</classes>
+	</test>
+</suite>
+```
+
+#### Step 5: Create .gitignore File
+
+Create `.gitignore` in project root:
+```
+# Compiled class files
+*.class
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# TestNG
+test-output/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ChromeDriver logs
+chromedriver.log
